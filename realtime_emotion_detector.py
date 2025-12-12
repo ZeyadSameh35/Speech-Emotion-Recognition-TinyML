@@ -30,7 +30,7 @@ class RealtimeEmotionDetector:
         # Audio parameters
         self.SAMPLE_RATE = 16000
         self.CHUNK_SIZE = 1024  # Audio buffer size
-        self.RECORD_SECONDS = 2  # Duration of audio to analyze
+        self.RECORD_SECONDS = 5  # Duration of audio to analyze
         self.CHANNELS = 1
         self.FORMAT = pyaudio.paInt16
         
